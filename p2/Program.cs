@@ -17,7 +17,6 @@ namespace p2
           public static SqlConnection Connection = new SqlConnection(@"Data Source = AANDROID-123122\SQLEXPRESS; Initial Catalog = p1; Integrated Security = True");
         
 
-       // public static SqlConnection Connection = new SqlConnection(@" server=192.168.0.10,1433; database=p2;  user id=admin;    password=123456");
         public static SqlCommand Command = new SqlCommand("", Connection);
         public static string role = "";
         public static void cls(Form frm)
